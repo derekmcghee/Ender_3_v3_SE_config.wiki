@@ -11,7 +11,7 @@ First we need to Launch Putty (or your choice of SSH client, we all inclusive he
 Ngl. If you dont know how to do this part, I know i said its the idiots guide, i didnt say its missing braintissue level. 
 I am assuming you know this part. 
 
-Now we are in we are going to follow KILOUAHs directions! Enough of me and my shite jokes, KILUAH is the real star here!
+Now we are in we are going to follow KIAUH's directions! Enough of me and my shite jokes, KILUAH is the real star here!
 
 The most important step in my guide here, is Dont get too far ahead antsypants using their install guide.
 

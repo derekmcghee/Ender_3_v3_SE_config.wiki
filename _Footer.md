@@ -1,1 +1,1 @@
-Installing Klipper over breakfast, with Karl.
+Intro and Contents

@@ -1,0 +1,22 @@
+CUSTOM FORKS AND REPOS? BAH! 
+Back in my day, we had to level our printers in the snow uphill both ways for a firmware update!
+Back in my day we called these Semi-Bi-Yearly Firmware releases!n BAH. Foot in your ass.
+
+NO Seriously, The many many options this opens up to the common and semi - advanced users, not to mention the DEVs
+out there??? Now granted im no expert, nor have i owned a FDM since i was 2, but i can say i feel this is a part of klippers growth and development so fast.. well that or AI. who knows.
+
+So we have our helper installed, but hold on there slugger! We need to do one small thing to "unlock" the custom fork repo comes in! 
+Now, I used Notepad++ and the NppFTP Plug in to accomplish this, if ur a console sudo judo black bet, feel free to execute this step however 
+you are most comfortable. I prefer jus a tank top n socks to be comfortable so you do you!
+
+So, buckle up for the complex hard part. To unlock it, we need to...
+
+![image](https://github.com/derekmcghee/Ender_3_v3_SE_config/assets/8764038/cad80eda-a666-45b5-aac4-908daf9777f7)
+
+
+Rename it? Thats it? Fuck yes it is! n its AMAZING =D Then, we need to add the url of the desired forks into said newly renamed txt file!
+
+![image](https://github.com/derekmcghee/Ender_3_v3_SE_config/assets/8764038/f6b57a40-a692-441b-a4b1-fd93763c3d18)
+You can me multitasking like a bawwwwsss her, both rightclick renaming AND PastyNipsin both the OG Fork, and the 3v3se development fork.
+
+BOOM. Done. Lets zip outta here and head back to our new friend in KIAUH on the ssh.

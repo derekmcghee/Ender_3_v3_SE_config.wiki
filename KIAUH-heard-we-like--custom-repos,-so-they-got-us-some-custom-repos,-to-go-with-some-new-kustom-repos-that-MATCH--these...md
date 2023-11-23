@@ -3,11 +3,16 @@ Back in my day, we had to level our printers in the snow uphill both ways for a 
 Back in my day we called these Semi-Bi-Yearly Firmware releases!n BAH. Foot in your ass.
 
 NO Seriously, The many many options this opens up to the common and semi - advanced users, not to mention the DEVs
-out there??? Now granted im no expert, nor have i owned a FDM since i was 2, but i can say i feel this is a part of klippers growth and development so fast.. well that or AI. who knows.
+out there??? Now granted im no expert, nor have i owned a FDM since i was 2, but i feel its been a part of 
+klippers growth and development so fast.. well that or AI. who knows. its not papa elon. hes playing D4 seasonals....
+explains the cybertruck delay...
 
-So we have our helper installed, but hold on there slugger! We need to do one small thing to "unlock" the custom fork repo comes in! 
-Now, I used Notepad++ and the NppFTP Plug in to accomplish this, if ur a console sudo judo black bet, feel free to execute this step however 
-you are most comfortable. I prefer jus a tank top n socks to be comfortable so you do you!
+So, we have our helper installed, but hold on there slugger! We need to do one small thing to 
+"unlock" the custom fork repos! 
+Now, I used Notepad++ and the NppFTP Plug in to accomplish this, if youre a console sudo judo black bet, feel free 
+to trip this trap err i mean, to execute this step, however you are most comfortable. 
+Me? Oh i cant believe you asked! Typically, I prefer jus a tank top n socks to be comfortable, but it makes the
+MiG welding guys SUPER Uncomfortable.... and thats why I do it, so you do you too!
 
 So, buckle up for the complex hard part. To unlock it, we need to...
 

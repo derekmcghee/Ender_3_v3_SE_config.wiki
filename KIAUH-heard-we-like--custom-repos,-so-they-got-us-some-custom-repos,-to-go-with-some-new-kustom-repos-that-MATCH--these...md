@@ -22,6 +22,7 @@ So, buckle up for the complex hard part. To unlock it, we need to...
 Rename it? Thats it? Fuck yes it is! n its AMAZING =D Then, we need to add the url of the desired forks into said newly renamed txt file!
 
 ![image](https://github.com/derekmcghee/Ender_3_v3_SE_config/assets/8764038/f6b57a40-a692-441b-a4b1-fd93763c3d18)
-You can me multitasking like a bawwwwsss her, both rightclick renaming AND PastyNipsin both the OG Fork, and the 3v3se development fork.
+Notice me multitasking like a bawwwwsss here, both rightclick renaming AND PastyNipsin both the OG Fork, and the 3v3se development fork.
+Like doing String Theory and chewing bubble gum. Piece of cheeze man.
 
 BOOM. Done. Lets zip outta here and head back to our new friend in KIAUH on the ssh.
